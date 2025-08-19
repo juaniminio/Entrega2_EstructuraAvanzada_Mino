@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <title>Inicio · Entrega 2</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Entrega 2: estructura avanzada, estilo y deploy con GitHub Pages.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+  </head>
+  <body>
+
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="shadow-sm position-sticky top-0 bg-white" style="z-index:1080">
+      <nav class="navbar navbar-expand-lg container" aria-label="Navegación principal">
+        <a class="navbar-brand fw-bold brand" href="index.html">Entrega 2</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="container-xxl py-5 py-lg-6">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-6">
+            <h1 class="display-5 fw-800 lh-tight">Sitio con estructura y estilo avanzados</h1>
+            <p class="lead text-muted mt-3">HTML semántico, Bootstrap, Grid/Flex y un CSS propio que ajusta la estética del framework.</p>
+            <div class="d-flex gap-3 mt-4">
+              <a class="btn btn-primary btn-lg" href="#servicios">Ver contenido</a>
+              <a class="btn btn-outline-primary btn-lg" href="about.html">Metodología</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <figure class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-sm">
+              <img src="assets/img/hero.svg" class="object-fit-cover" alt="Ilustración de una interfaz limpia y moderna" loading="lazy" width="960" height="540">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="bg-light py-5 border-top border-bottom">
+        <div class="container">
+          <header class="mb-4 text-center">
+            <h2 class="h1 fw-800">Contenido de la entrega</h2>
+            <p class="text-muted">Estructura sólida, estilos consistentes y buenas prácticas de performance.</p>
+          </header>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <article class="col">
+              <div class="card h-100 shadow-sm">
+                <img src="https://picsum.photos/seed/estructura/600/400" class="card-img-top" alt="Esquema de secciones y contenedores" loading="lazy" width="600" height="400">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 fw-bold">HTML semántico</h3>
+                  <p class="text-muted flex-grow-1">`header`, `main`, `section`, `footer`, navegación clara y alt descriptivos.</p>
+                  <a href="about.html#accesibilidad" class="btn btn-outline-primary mt-2 align-self-start">Accesibilidad</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="col">
+              <div class="card h-100 shadow-sm">
+                <img src="https://picsum.photos/seed/estilo/600/400" class="card-img-top" alt="Muestra de estilos y componentes" loading="lazy" width="600" height="400">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 fw-bold">CSS avanzado</h3>
+                  <p class="text-muted flex-grow-1">Variables, capas de cascada, tipografía fluida, foco visible y modo oscuro.</p>
+                  <a href="galeria.html#layout" class="btn btn-outline-primary mt-2 align-self-start">Ver layout</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="col">
+              <div class="card h-100 shadow-sm">
+                <img src="https://picsum.photos/seed/perf/600/400" class="card-img-top" alt="Indicadores de rendimiento web" loading="lazy" width="600" height="400">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h5 fw-bold">Optimización</h3>
+                  <p class="text-muted flex-grow-1">Imágenes con lazy-load, CDN y sin overflow horizontal.</p>
+                  <a href="about.html#performance" class="btn btn-outline-primary mt-2 align-self-start">Buenas prácticas</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="container py-5" id="demo">
+        <div class="row g-4">
+          <div class="col-12 col-lg-7">
+            <h2 class="h3 fw-800">Cronograma</h2>
+            <div class="table-responsive">
+              <table class="table table-striped align-middle">
+                <caption class="text-muted">Hitos del proyecto.</caption>
+                <thead><tr><th>Hito</th><th>Descripción</th><th>Entrega</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">1</th><td>Prototipo y estructura</td><td><span class="badge bg-primary">Semana 1</span></td></tr>
+                  <tr><th scope="row">2</th><td>Maquetado con Bootstrap</td><td><span class="badge bg-primary">Semana 2</span></td></tr>
+                  <tr><th scope="row">3</th><td>Estilo avanzado + QA</td><td><span class="badge bg-primary">Semana 3</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <h2 class="h3 fw-800">Checklist</h2>
+            <ul class="list-group shadow-sm">
+              <li class="list-group-item">Semántica y estructura</li>
+              <li class="list-group-item">Accesible con teclado</li>
+              <li class="list-group-item">Alt en imágenes</li>
+              <li class="list-group-item">Sin overflow horizontal</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-auto border-top py-4 bg-white">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <small class="text-muted">© <span id="anio"></span> Entrega 2</small>
+        <nav aria-label="Redes">
+          <ul class="nav gap-2">
+            <li class="nav-item"><a class="nav-link px-2" href="#" aria-label="Instagram">Instagram</a></li>
+            <li class="nav-item"><a class="nav-link px-2" href="#" aria-label="X">X</a></li>
+            <li class="nav-item"><a class="nav-link px-2" href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="assets/js/app.js"></script>
+
+  </body>
+</html>
